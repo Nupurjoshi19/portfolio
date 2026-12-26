@@ -1,0 +1,1505 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nupur Joshi — AI/ML Undergraduate</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-hairline': '#D4AF37',
+        'nebula-violet': '#8E6BB8',
+        'nebula-rose': '#C97A8E',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#554300',
+        'light-secondary': '#704E99',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1ABFE',
+        'light-on-secondary-container': '#5C3B84',
+        'light-tertiary': '#8E495C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F09BB0',
+        'light-on-tertiary-container': '#703043',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#161B2C',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D5D9F1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DDE1FA',
+        'light-on-surface': '#161B2C',
+        'light-surface-variant': '#EDE1CA',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'light-inverse-surface': '#2B3042',
+        'light-inverse-on-surface': '#EFF0FF',
+        'light-inverse-primary': '#E9C349',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#3C2F00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#554300',
+        'dark-secondary': '#DAB9FF',
+        'dark-on-secondary': '#401E67',
+        'dark-secondary-container': '#5A3982',
+        'dark-on-secondary-container': '#CEA8FA',
+        'dark-tertiary': '#FFBDCC',
+        'dark-on-tertiary': '#561C2E',
+        'dark-tertiary-container': '#F09BB0',
+        'dark-on-tertiary-container': '#703043',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1324',
+        'dark-on-background': '#DDE1FA',
+        'dark-surface': '#0E1324',
+        'dark-surface-dim': '#0E1324',
+        'dark-surface-bright': '#34384B',
+        'dark-surface-container-lowest': '#080D1E',
+        'dark-surface-container-low': '#161B2C',
+        'dark-surface-container': '#1A1F30',
+        'dark-surface-container-high': '#24293B',
+        'dark-surface-container-highest': '#2F3447',
+        'dark-on-surface': '#DDE1FA',
+        'dark-surface-variant': '#4D4635',
+        'dark-on-surface-variant': '#D0C5AF',
+        'dark-outline': '#99907C',
+        'dark-outline-variant': '#4D4635',
+        'dark-inverse-surface': '#DDE1FA',
+        'dark-inverse-on-surface': '#2B3042',
+        'dark-inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Playfair"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '78px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '450ms',
+        'orbit-drift': '60000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'orbit-drift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'orbit-drift': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Night Observatory atmospheric sky: deep navy, soft violet & rose nebula, fine star field */
+    .observatory-sky {
+      background-color: #0E1324;
+      background-image:
+        radial-gradient(ellipse 65% 45% at 78% 12%, rgba(142, 107, 184, 0.18), transparent 70%),
+        radial-gradient(ellipse 55% 40% at 18% 38%, rgba(201, 122, 142, 0.12), transparent 70%),
+        radial-gradient(ellipse 70% 50% at 82% 72%, rgba(142, 107, 184, 0.14), transparent 75%),
+        radial-gradient(1px 1px at 12% 8%, rgba(221, 225, 250, 0.55), transparent),
+        radial-gradient(1px 1px at 26% 19%, rgba(242, 202, 80, 0.45), transparent),
+        radial-gradient(1.5px 1.5px at 44% 11%, rgba(221, 225, 250, 0.4), transparent),
+        radial-gradient(1px 1px at 67% 6%, rgba(221, 225, 250, 0.5), transparent),
+        radial-gradient(1px 1px at 88% 24%, rgba(242, 202, 80, 0.4), transparent),
+        radial-gradient(1.5px 1.5px at 93% 48%, rgba(221, 225, 250, 0.45), transparent),
+        radial-gradient(1px 1px at 8% 62%, rgba(221, 225, 250, 0.35), transparent),
+        radial-gradient(1px 1px at 31% 79%, rgba(242, 202, 80, 0.35), transparent),
+        radial-gradient(1.5px 1.5px at 58% 88%, rgba(221, 225, 250, 0.4), transparent),
+        radial-gradient(1px 1px at 76% 94%, rgba(221, 225, 250, 0.45), transparent);
+      background-repeat: no-repeat;
+    }
+
+    @keyframes slowOrbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes planetFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes nebulaDrift {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    @keyframes ringSway {
+      0%, 100% { transform: rotate(-18deg); }
+      50% { transform: rotate(-13deg); }
+    }
+    @keyframes shootingStar {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      8% { opacity: 0.9; }
+      28% { transform: translate(-150px, 85px); opacity: 0; }
+      100% { transform: translate(-150px, 85px); opacity: 0; }
+    }
+    .orbit-drift {
+      animation: slowOrbit 22s linear infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .orbit-drift-reverse {
+      animation: slowOrbit 36s linear infinite reverse;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .galaxy-spin {
+      animation: slowOrbit 48s linear infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .planet-float {
+      animation: planetFloat 7s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .ring-sway {
+      animation: ringSway 10s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .shooting-star {
+      animation: shootingStar 7.5s ease-out 1.5s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .star-twinkle {
+      animation: starTwinkle 4.5s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .star-twinkle-delayed {
+      animation: starTwinkle 6s ease-in-out 2s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .nebula-drift {
+      animation: nebulaDrift 12s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .star-layer {
+      will-change: transform;
+    }
+    .celestial-layer {
+      transition: opacity 420ms ease, transform 420ms ease;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .galaxy-3d-stage {
+      perspective: 900px;
+      transform-style: preserve-3d;
+    }
+    .galaxy-nav-node {
+      will-change: transform, opacity;
+      transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease;
+    }
+    #celestial-viewport[data-view="observatory"] #galaxy-nav-nodes,
+    #celestial-viewport[data-view="planet"] #galaxy-nav-nodes {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #celestial-viewport[data-view="planet"] .layer-galaxy,
+    #celestial-viewport[data-view="planet"] #galaxy-3d-canvas {
+      opacity: 0.22;
+    }
+    #celestial-viewport[data-view="planet"] .layer-planet {
+      opacity: 1;
+      transform: scale(1.12);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-drift, .orbit-drift-reverse, .galaxy-spin, .planet-float, .ring-sway, .shooting-star, .star-twinkle, .star-twinkle-delayed, .nebula-drift {
+        animation: none;
+      }
+      .star-layer, .celestial-layer {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="observatory-sky min-h-[1024px] relative overflow-x-clip" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Subtle Parallax Starfield Across Sections -->
+    <div id="parallax-starfield" aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      <svg class="star-layer w-full h-[1433px]" data-parallax-speed="0.06" viewBox="0 0 1280 1200" preserveAspectRatio="xMidYMid slice" fill="none" data-stitch-vh="h-[1433px]===h-[140vh]">
+        <circle cx="96" cy="110" r="1" fill="#DDE1FA" fill-opacity="0.45"></circle>
+        <circle cx="240" cy="260" r="1.2" fill="#F2CA50" fill-opacity="0.35"></circle>
+        <circle cx="410" cy="145" r="0.9" fill="#DDE1FA" fill-opacity="0.4"></circle>
+        <circle cx="590" cy="340" r="1.1" fill="#DAB9FF" fill-opacity="0.38"></circle>
+        <circle cx="780" cy="180" r="1" fill="#DDE1FA" fill-opacity="0.42"></circle>
+        <circle cx="960" cy="290" r="1.3" fill="#F2CA50" fill-opacity="0.32"></circle>
+        <circle cx="1140" cy="120" r="1" fill="#DDE1FA" fill-opacity="0.45"></circle>
+        <circle cx="160" cy="580" r="1.1" fill="#FFBDCC" fill-opacity="0.34"></circle>
+        <circle cx="380" cy="720" r="0.9" fill="#DDE1FA" fill-opacity="0.4"></circle>
+        <circle cx="660" cy="640" r="1.2" fill="#F2CA50" fill-opacity="0.34"></circle>
+        <circle cx="890" cy="790" r="1" fill="#DAB9FF" fill-opacity="0.38"></circle>
+        <circle cx="1110" cy="610" r="1.1" fill="#DDE1FA" fill-opacity="0.42"></circle>
+        <circle cx="270" cy="980" r="1" fill="#DDE1FA" fill-opacity="0.4"></circle>
+        <circle cx="540" cy="1090" r="1.2" fill="#F2CA50" fill-opacity="0.34"></circle>
+        <circle cx="840" cy="1020" r="1" fill="#DDE1FA" fill-opacity="0.38"></circle>
+        <circle cx="1070" cy="940" r="1.1" fill="#FFBDCC" fill-opacity="0.32"></circle>
+      </svg>
+      <svg class="star-layer w-full h-[1433px] absolute inset-0" data-parallax-speed="0.14" viewBox="0 0 1280 1200" preserveAspectRatio="xMidYMid slice" fill="none" data-stitch-vh="h-[1433px]===h-[140vh]">
+        <circle cx="145" cy="190" r="1.4" fill="#F2CA50" fill-opacity="0.5"></circle>
+        <circle cx="515" cy="95" r="1.3" fill="#DDE1FA" fill-opacity="0.55"></circle>
+        <circle cx="865" cy="390" r="1.5" fill="#DAB9FF" fill-opacity="0.45"></circle>
+        <circle cx="1210" cy="310" r="1.3" fill="#F2CA50" fill-opacity="0.45"></circle>
+        <circle cx="85" cy="480" r="1.4" fill="#DDE1FA" fill-opacity="0.5"></circle>
+        <circle cx="465" cy="520" r="1.3" fill="#FFBDCC" fill-opacity="0.42"></circle>
+        <circle cx="740" cy="550" r="1.5" fill="#F2CA50" fill-opacity="0.48"></circle>
+        <circle cx="1020" cy="470" r="1.4" fill="#DDE1FA" fill-opacity="0.52"></circle>
+        <circle cx="310" cy="850" r="1.4" fill="#DAB9FF" fill-opacity="0.45"></circle>
+        <circle cx="630" cy="890" r="1.3" fill="#DDE1FA" fill-opacity="0.5"></circle>
+        <circle cx="950" cy="870" r="1.5" fill="#F2CA50" fill-opacity="0.46"></circle>
+        <circle cx="1185" cy="1080" r="1.3" fill="#DDE1FA" fill-opacity="0.48"></circle>
+      </svg>
+      <svg class="star-layer w-full h-[1433px] absolute inset-0" data-parallax-speed="0.24" viewBox="0 0 1280 1200" preserveAspectRatio="xMidYMid slice" fill="none" data-stitch-vh="h-[1433px]===h-[140vh]">
+        <circle cx="320" cy="215" r="1.8" fill="#F2CA50" fill-opacity="0.55"></circle>
+        <circle cx="695" cy="255" r="1.6" fill="#DDE1FA" fill-opacity="0.55"></circle>
+        <circle cx="1080" cy="210" r="1.7" fill="#DAB9FF" fill-opacity="0.5"></circle>
+        <circle cx="195" cy="690" r="1.8" fill="#F2CA50" fill-opacity="0.5"></circle>
+        <circle cx="815" cy="710" r="1.6" fill="#FFBDCC" fill-opacity="0.46"></circle>
+        <circle cx="1150" cy="760" r="1.7" fill="#DDE1FA" fill-opacity="0.52"></circle>
+        <circle cx="445" cy="1040" r="1.8" fill="#F2CA50" fill-opacity="0.5"></circle>
+        <circle cx="920" cy="1110" r="1.6" fill="#DAB9FF" fill-opacity="0.48"></circle>
+      </svg>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-dark-background/80 backdrop-blur-md border-b border-gold-hairline/20">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#hero" class="flex items-center gap-gutter-sm text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+            <circle cx="12" cy="12" r="9" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.7"></circle>
+            <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-24 12 12)" stroke="#F2CA50" stroke-width="1"></ellipse>
+            <circle cx="12" cy="12" r="2.2" fill="#F2CA50"></circle>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg tracking-tight">Nupur Joshi</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">About</a>
+          <a href="#projects" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Projects</a>
+          <a href="#open-source" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Open Source</a>
+          <a href="#journey" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Journey</a>
+          <a href="#skills" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Skills</a>
+          <a href="#achievements" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Achievements</a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container/80 border border-gold-hairline/40 text-dark-on-surface hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-gold-hairline/20 bg-dark-background/95 backdrop-blur-md px-page-margin py-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="#about" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">About</a>
+          <a href="#projects" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Projects</a>
+          <a href="#open-source" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Open Source</a>
+          <a href="#journey" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Journey</a>
+          <a href="#skills" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Skills</a>
+          <a href="#achievements" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Achievements</a>
+          <a href="#contact" class="mobile-nav-link py-2.5 px-3 rounded-md font-label text-label-lg text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-primary transition-colors duration-state-change">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-page-margin relative z-10">
+
+      <!-- 1. Hero Section -->
+      <section id="hero" class="relative pt-16 pb-24 md:pt-24 md:pb-28 grid grid-cols-1 lg:grid-cols-12 items-center gap-12">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg z-10">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-dark-surface-container/80 backdrop-blur-md border border-gold-hairline/50 text-dark-primary font-label text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-primary shrink-0" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">All India Rank 38, National AI Olympiad 2026 (Advanced)</span>
+          </span>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">Nupur Joshi</h1>
+            <p data-design-text-token="headline-md" class="font-headline italic text-headline-md text-dark-secondary">
+              AI/ML Undergraduate
+            </p>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            I build machine learning projects that go beyond notebooks.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+              <span data-design-text-token="label-lg">View Projects</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Galaxy Navigation View & Ringed Planet -->
+        <div id="celestial-viewport" data-view="3d-nav" class="lg:col-span-5 flex flex-col items-center justify-center gap-gutter-md relative">
+          <div id="galaxy-3d-stage" class="galaxy-3d-stage relative w-full max-w-md aspect-square cursor-grab active:cursor-grabbing select-none">
+            <canvas id="galaxy-3d-canvas" width="440" height="440" aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none transition-opacity duration-state-change"></canvas>
+            <svg id="celestial-svg" viewBox="0 0 420 420" class="relative z-10 w-full h-full pointer-events-none" role="img" aria-label="Interactive 3D spiral galaxy, astrolabe rings, and ringed planet">
+            <defs>
+              <radialGradient id="planetSphere" cx="34%" cy="30%" r="72%">
+                <stop offset="0%" stop-color="#47548C"></stop>
+                <stop offset="42%" stop-color="#232B52"></stop>
+                <stop offset="78%" stop-color="#12172E"></stop>
+                <stop offset="100%" stop-color="#080C1A"></stop>
+              </radialGradient>
+              <radialGradient id="planetRimGlow" cx="28%" cy="28%" r="65%">
+                <stop offset="0%" stop-color="#F2CA50" stop-opacity="0.18"></stop>
+                <stop offset="50%" stop-color="#DAB9FF" stop-opacity="0.08"></stop>
+                <stop offset="100%" stop-color="#080C1A" stop-opacity="0"></stop>
+              </radialGradient>
+              <radialGradient id="nebulaHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#8E6BB8" stop-opacity="0.30"></stop>
+                <stop offset="45%" stop-color="#C97A8E" stop-opacity="0.14"></stop>
+                <stop offset="78%" stop-color="#1A1F30" stop-opacity="0.04"></stop>
+                <stop offset="100%" stop-color="#0E1324" stop-opacity="0"></stop>
+              </radialGradient>
+              <linearGradient id="goldRingGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.12"></stop>
+                <stop offset="28%" stop-color="#F2CA50" stop-opacity="0.88"></stop>
+                <stop offset="52%" stop-color="#FFF0B8" stop-opacity="0.98"></stop>
+                <stop offset="78%" stop-color="#D4AF37" stop-opacity="0.60"></stop>
+                <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.10"></stop>
+              </linearGradient>
+              <linearGradient id="spiralArmViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#DAB9FF" stop-opacity="0.55"></stop>
+                <stop offset="55%" stop-color="#8E6BB8" stop-opacity="0.22"></stop>
+                <stop offset="100%" stop-color="#8E6BB8" stop-opacity="0"></stop>
+              </linearGradient>
+              <linearGradient id="spiralArmRose" x1="100%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#FFBDCC" stop-opacity="0.50"></stop>
+                <stop offset="55%" stop-color="#C97A8E" stop-opacity="0.20"></stop>
+                <stop offset="100%" stop-color="#C97A8E" stop-opacity="0"></stop>
+              </linearGradient>
+              <linearGradient id="shootingStarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FFF4CC" stop-opacity="0.95"></stop>
+                <stop offset="40%" stop-color="#F2CA50" stop-opacity="0.55"></stop>
+                <stop offset="100%" stop-color="#F2CA50" stop-opacity="0"></stop>
+              </linearGradient>
+              <clipPath id="planetUpperHalf">
+                <rect x="0" y="0" width="420" height="210"></rect>
+              </clipPath>
+              <clipPath id="planetLowerHalf">
+                <rect x="0" y="210" width="420" height="210"></rect>
+              </clipPath>
+              <!-- Ringlet motion path for shepherd particle -->
+              <path id="ringletPath" d="M 48 210 A 162 43 0 1 1 372 210 A 162 43 0 1 1 48 210 Z"></path>
+            </defs>
+
+            <!-- Soft nebula halo behind galaxy & planet -->
+            <circle cx="210" cy="210" r="198" fill="url(#nebulaHalo)" class="nebula-drift"></circle>
+
+            <!-- Interactive Galaxy & Astrolabe Layer -->
+            <g class="celestial-layer layer-galaxy">
+              <g id="parallax-galaxy">
+                <!-- Rotating Spiral Galaxy Arms & Stardust -->
+                <g class="galaxy-spin">
+                  <!-- Outer faint galactic disc -->
+                  <circle cx="210" cy="210" r="176" fill="none" stroke="#8E6BB8" stroke-width="0.5" stroke-opacity="0.14" stroke-dasharray="2 8"></circle>
+                  <!-- Spiral Arm 1 (Violet-Gold) -->
+                  <path d="M 210 210 C 235 168, 295 152, 338 188 C 378 222, 374 292, 326 338 C 282 380, 206 392, 146 364" fill="none" stroke="url(#spiralArmViolet)" stroke-width="10" stroke-linecap="round" stroke-opacity="0.45"></path>
+                  <path d="M 210 210 C 235 168, 295 152, 338 188 C 378 222, 374 292, 326 338 C 282 380, 206 392, 146 364" fill="none" stroke="#F2CA50" stroke-width="0.85" stroke-opacity="0.32" stroke-dasharray="2 9"></path>
+                  <!-- Spiral Arm 2 (Rose-Gold) -->
+                  <path d="M 210 210 C 185 252, 125 268, 82 232 C 42 198, 46 128, 94 82 C 138 40, 214 28, 274 56" fill="none" stroke="url(#spiralArmRose)" stroke-width="10" stroke-linecap="round" stroke-opacity="0.42"></path>
+                  <path d="M 210 210 C 185 252, 125 268, 82 232 C 42 198, 46 128, 94 82 C 138 40, 214 28, 274 56" fill="none" stroke="#FFBDCC" stroke-width="0.8" stroke-opacity="0.28" stroke-dasharray="2 9"></path>
+                  <!-- Stardust clusters embedded in the spiral arms -->
+                  <circle cx="318" cy="176" r="1.5" fill="#DAB9FF" fill-opacity="0.8"></circle>
+                  <circle cx="354" cy="236" r="1.2" fill="#F2CA50" fill-opacity="0.75"></circle>
+                  <circle cx="316" cy="342" r="1.6" fill="#DAB9FF" fill-opacity="0.7"></circle>
+                  <circle cx="212" cy="376" r="1.3" fill="#FFBDCC" fill-opacity="0.75"></circle>
+                  <circle cx="102" cy="244" r="1.5" fill="#FFBDCC" fill-opacity="0.8"></circle>
+                  <circle cx="66" cy="184" r="1.2" fill="#F2CA50" fill-opacity="0.75"></circle>
+                  <circle cx="104" cy="78" r="1.6" fill="#FFBDCC" fill-opacity="0.7"></circle>
+                  <circle cx="208" cy="44" r="1.3" fill="#DAB9FF" fill-opacity="0.75"></circle>
+                </g>
+
+                <!-- Astrolabe Degree-Ticked Outer Ring (clockwise orbit) -->
+                <g class="orbit-drift">
+                  <circle cx="210" cy="210" r="196" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.30" stroke-dasharray="1.5 11.3"></circle>
+                  <circle cx="210" cy="210" r="184" fill="none" stroke="#D4AF37" stroke-width="0.65" stroke-opacity="0.26" stroke-dasharray="4 7"></circle>
+                  <!-- Primary Golden Moon with Halo -->
+                  <circle cx="210" cy="26" r="7.5" fill="none" stroke="#D4AF37" stroke-width="0.75" stroke-opacity="0.55"></circle>
+                  <circle cx="210" cy="26" r="3.4" fill="#F2CA50"></circle>
+                  <!-- Opposite Rose Moonlet -->
+                  <circle cx="210" cy="394" r="2.2" fill="#FFBDCC"></circle>
+                </g>
+
+                <!-- Inner Ecliptic Ring (counter-clockwise orbit) -->
+                <g class="orbit-drift-reverse">
+                  <circle cx="210" cy="210" r="146" fill="none" stroke="#D4AF37" stroke-width="0.75" stroke-opacity="0.24"></circle>
+                  <!-- Cardinal astrolabe diamond markers -->
+                  <polygon points="210,60 213,64 210,68 207,64" fill="#F2CA50" fill-opacity="0.75"></polygon>
+                  <polygon points="210,352 213,356 210,360 207,356" fill="#F2CA50" fill-opacity="0.75"></polygon>
+                  <circle cx="356" cy="210" r="2.8" fill="#DAB9FF"></circle>
+                  <circle cx="356" cy="210" r="6" fill="none" stroke="#DAB9FF" stroke-width="0.6" stroke-opacity="0.4"></circle>
+                  <circle cx="64" cy="210" r="2" fill="#F2CA50"></circle>
+                </g>
+              </g>
+            </g>
+
+            <!-- Delicate Shooting Star Streak -->
+            <g id="hero-shooting-star" class="shooting-star">
+              <line x1="358" y1="68" x2="394" y2="48" stroke="url(#shootingStarGrad)" stroke-width="1.5" stroke-linecap="round"></line>
+              <circle cx="358" cy="68" r="1.6" fill="#FFF4CC"></circle>
+            </g>
+
+            <!-- Interactive Ringed Planet Layer -->
+            <g class="celestial-layer layer-planet">
+              <g id="parallax-planet">
+                <!-- Floating Ringed Planet Group -->
+                <g class="planet-float">
+                  <!-- Back half of rings (clipped cleanly at y <= 210, swaying gently inside) -->
+                  <g clip-path="url(#planetUpperHalf)">
+                    <g class="ring-sway">
+                      <ellipse cx="210" cy="210" rx="162" ry="43" fill="none" stroke="url(#goldRingGrad)" stroke-width="1.5"></ellipse>
+                      <ellipse cx="210" cy="210" rx="143" ry="36" fill="none" stroke="#D4AF37" stroke-width="0.8" stroke-opacity="0.45"></ellipse>
+                      <ellipse cx="210" cy="210" rx="125" ry="30" fill="none" stroke="#FFBDCC" stroke-width="0.65" stroke-opacity="0.32"></ellipse>
+                    </g>
+                  </g>
+
+                  <!-- Planet Sphere -->
+                  <circle cx="210" cy="210" r="78" fill="url(#planetSphere)" stroke="#D4AF37" stroke-width="0.85" stroke-opacity="0.4"></circle>
+                  <circle cx="210" cy="210" r="78" fill="url(#planetRimGlow)"></circle>
+                  <!-- Subtle atmospheric bands on planet -->
+                  <path d="M 140 184 Q 210 202 280 182" fill="none" stroke="#DAB9FF" stroke-width="1" stroke-opacity="0.22"></path>
+                  <path d="M 134 214 Q 210 232 286 210" fill="none" stroke="#FFBDCC" stroke-width="0.85" stroke-opacity="0.16"></path>
+                  <path d="M 146 240 Q 210 256 274 238" fill="none" stroke="#F2CA50" stroke-width="0.7" stroke-opacity="0.14"></path>
+
+                  <!-- Front half of rings (clipped cleanly at y >= 210, swaying gently inside) -->
+                  <g clip-path="url(#planetLowerHalf)">
+                    <g class="ring-sway">
+                      <ellipse cx="210" cy="210" rx="162" ry="43" fill="none" stroke="url(#goldRingGrad)" stroke-width="1.8"></ellipse>
+                      <ellipse cx="210" cy="210" rx="143" ry="36" fill="none" stroke="#F2CA50" stroke-width="0.95" stroke-opacity="0.6"></ellipse>
+                      <ellipse cx="210" cy="210" rx="125" ry="30" fill="none" stroke="#FFBDCC" stroke-width="0.75" stroke-opacity="0.38"></ellipse>
+                      <!-- Orbiting shepherd particle gliding along the golden ring -->
+                      <circle r="2.4" fill="#FFF4CC">
+                        <animateMotion dur="11s" repeatCount="indefinite">
+                          <mpath href="#ringletPath"></mpath>
+                        </animateMotion>
+                      </circle>
+                      <circle r="1.6" fill="#DAB9FF">
+                        <animateMotion dur="11s" begin="-5.5s" repeatCount="indefinite">
+                          <mpath href="#ringletPath"></mpath>
+                        </animateMotion>
+                      </circle>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+
+            <!-- Fine twinkling accent stars -->
+            <circle cx="62" cy="78" r="1.7" fill="#F2CA50" class="star-twinkle"></circle>
+            <circle cx="352" cy="112" r="1.4" fill="#DDE1FA" class="star-twinkle-delayed"></circle>
+            <circle cx="88" cy="332" r="1.4" fill="#DAB9FF" class="star-twinkle-delayed"></circle>
+            <circle cx="334" cy="340" r="1.9" fill="#F2CA50" class="star-twinkle"></circle>
+            <circle cx="42" cy="224" r="1.2" fill="#DDE1FA" class="star-twinkle"></circle>
+            <circle cx="378" cy="248" r="1.3" fill="#FFBDCC" class="star-twinkle-delayed"></circle>
+          </svg>
+
+            <!-- 3D Projected Orbital Section Waypoints -->
+            <nav id="galaxy-nav-nodes" aria-label="3D Galaxy Section Navigation" class="absolute inset-0 z-20 pointer-events-none transition-opacity duration-state-change">
+              <a href="#about" data-orbit-angle="0" data-orbit-radius="158" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-primary shrink-0" aria-hidden="true"></span>
+                <span>About</span>
+              </a>
+              <a href="#projects" data-orbit-angle="0.90" data-orbit-radius="168" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-primary shrink-0" aria-hidden="true"></span>
+                <span>Projects</span>
+              </a>
+              <a href="#open-source" data-orbit-angle="1.80" data-orbit-radius="154" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-secondary shrink-0" aria-hidden="true"></span>
+                <span>Open Source</span>
+              </a>
+              <a href="#journey" data-orbit-angle="2.70" data-orbit-radius="166" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-tertiary shrink-0" aria-hidden="true"></span>
+                <span>Journey</span>
+              </a>
+              <a href="#skills" data-orbit-angle="3.60" data-orbit-radius="156" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-secondary shrink-0" aria-hidden="true"></span>
+                <span>Skills</span>
+              </a>
+              <a href="#achievements" data-orbit-angle="4.50" data-orbit-radius="168" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-primary shrink-0" aria-hidden="true"></span>
+                <span>Achievements</span>
+              </a>
+              <a href="#contact" data-orbit-angle="5.40" data-orbit-radius="152" class="galaxy-nav-node pointer-events-auto absolute top-0 left-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container/85 backdrop-blur-md border border-gold-hairline/40 text-dark-on-surface font-label text-label-sm hover:border-dark-primary hover:text-dark-primary">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-tertiary shrink-0" aria-hidden="true"></span>
+                <span>Contact</span>
+              </a>
+            </nav>
+          </div>
+
+          <!-- Interactive Observatory View Controls -->
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="inline-flex items-center gap-gutter-xs p-1 rounded-full bg-dark-surface-container/75 backdrop-blur-md border border-gold-hairline/30" role="group" aria-label="Celestial view mode">
+              <button type="button" data-celestial-mode="3d-nav" aria-pressed="true" class="celestial-mode-btn px-3 py-1 rounded-full font-label text-label-sm bg-dark-primary text-dark-on-primary transition-colors duration-state-change">
+                3D Galaxy Nav
+              </button>
+              <button type="button" data-celestial-mode="observatory" aria-pressed="false" class="celestial-mode-btn px-3 py-1 rounded-full font-label text-label-sm text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">
+                Observatory
+              </button>
+              <button type="button" data-celestial-mode="planet" aria-pressed="false" class="celestial-mode-btn px-3 py-1 rounded-full font-label text-label-sm text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">
+                Ringed Planet
+              </button>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">
+              Drag sky to orbit in 3D · Click a star node to jump
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Section -->
+      <section id="about" class="py-16 border-t border-gold-hairline/20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">01 · Observatory Log</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+              About
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-lg p-gutter-xl rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface leading-relaxed text-pretty">
+                Third-year B.Tech student in Artificial Intelligence at Gandhinagar Institute of Technology, graduating 2028. Based in Ahmedabad, I am interested in machine learning, computer vision, and NLP, and was a member of the college Robotics Club in my 2nd year.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md pt-gutter-md border-t border-gold-hairline/20">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Institution</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Gandhinagar Institute of Technology</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Grades</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface tabular-nums">CGPA 9.25 · HSC 70% · SSC 91.57 percentile</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Location</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Ahmedabad</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Community</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Robotics Club (2nd Year)</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Projects Section -->
+      <section id="projects" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">02 · Deployed Systems</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Projects
+          </h2>
+        </div>
+
+        <!-- Featured Project: Affecto -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="mb-8 p-gutter-xl rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-gold-hairline/45 transition-colors duration-state-change hover:border-dark-primary">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Left column: info & links -->
+            <div class="lg:col-span-6 flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-dark-surface-container-high border border-gold-hairline/40 text-dark-primary font-label text-label-sm">
+                    <span data-design-text-token="label-sm">Featured Project</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Deployed on Render</span>
+                </div>
+
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">
+                  Affecto
+                </h3>
+
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+                  A web app that detects the emotion behind text (sadness, joy, love, anger, fear, surprise) with a probability for each.
+                </p>
+
+                <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">BiGRU</span>
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">TensorFlow/Keras</span>
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">FastAPI</span>
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">HTML</span>
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">CSS</span>
+                  <span class="px-3 py-1 rounded-full bg-dark-surface-container-low border border-gold-hairline/25 font-label text-label-sm text-dark-on-surface">JavaScript</span>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center gap-gutter-md pt-gutter-md border-t border-gold-hairline/20">
+                <a href="https://github.com/Nupurjoshi19/Affecto" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-dark-surface-container-high/80 border border-gold-hairline/35 text-dark-on-surface font-label text-label-lg hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                  <span data-design-text-token="label-lg">GitHub</span>
+                </a>
+                <a href="https://affecto.onrender.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg">Live Demo</span>
+                </a>
+              </footer>
+            </div>
+
+            <!-- Right column: Interactive "write a sentence" box -->
+            <div class="lg:col-span-6 p-gutter-lg rounded-md bg-dark-surface-container-lowest/80 border border-gold-hairline/30 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <label for="affecto-input" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-wider">
+                  Write a sentence
+                </label>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Interactive Preview</span>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-gutter-sm">
+                <input id="affecto-input" type="text" value="Watching the stars align after finally deploying my model!" placeholder="Write a sentence..." class="flex-1 px-gutter-md py-2.5 rounded-md bg-dark-surface-container border border-gold-hairline/30 text-dark-on-surface font-body text-body-md placeholder:text-dark-on-surface-variant/60 focus:border-dark-primary focus:ring-0">
+                <button id="affecto-analyze" type="button" class="px-gutter-md py-2.5 rounded-md bg-dark-surface-container-high border border-gold-hairline/40 text-dark-primary font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg">Analyze</span>
+                </button>
+              </div>
+
+              <div id="affecto-results" class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm pt-gutter-xs">
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">joy</span>
+                  <span data-emotion="joy" class="font-label text-label-sm text-dark-primary tabular-nums">78%</span>
+                </div>
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">surprise</span>
+                  <span data-emotion="surprise" class="font-label text-label-sm text-dark-secondary tabular-nums">12%</span>
+                </div>
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">love</span>
+                  <span data-emotion="love" class="font-label text-label-sm text-dark-tertiary tabular-nums">6%</span>
+                </div>
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">sadness</span>
+                  <span data-emotion="sadness" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">2%</span>
+                </div>
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">fear</span>
+                  <span data-emotion="fear" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">1%</span>
+                </div>
+                <div class="p-gutter-sm rounded-sm bg-dark-surface-container/80 border border-gold-hairline/20 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">anger</span>
+                  <span data-emotion="anger" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">1%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Other 2 Projects -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- CardioPredict -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 transition-colors duration-state-change hover:border-gold-hairline/70">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">CardioPredict</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Scikit-learn · Streamlit · Plotly</p>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Heart disease risk prediction with <span class="text-dark-primary tabular-nums">85% accuracy</span>.
+              </p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-gold-hairline/20">
+              <a href="https://github.com/Nupurjoshi19/CardioPredict" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-dark-surface-container-high/80 border border-gold-hairline/30 text-dark-on-surface font-label text-label-lg hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">GitHub</span>
+              </a>
+              <a href="https://cardiopredict-19.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Live Demo</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- LeftoverLens -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 transition-colors duration-state-change hover:border-gold-hairline/70">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">LeftoverLens</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Gemini · Streamlit</p>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Recipes from a fridge photo, using expiring food first.
+              </p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-gold-hairline/20">
+              <a href="https://github.com/Nupurjoshi19/leftoverlens" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-dark-surface-container-high/80 border border-gold-hairline/30 text-dark-on-surface font-label text-label-lg hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">GitHub</span>
+              </a>
+              <a href="https://leftoverlens.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Live Demo</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Open Source Section -->
+      <section id="open-source" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">03 · Community</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Open Source
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-dark-surface-container-high border border-gold-hairline/40 font-label text-label-sm text-dark-primary">
+                Contributor
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">
+                Elite Coders Winter of Code (ECWoC) 2027
+              </h3>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">2027 Cohort</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-dark-surface-container-high border border-gold-hairline/40 font-label text-label-sm text-dark-primary">
+                Contributor
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">
+                Social Winter of Code (SWoC) 2027
+              </h3>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Season 7</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-dark-surface-container-high border border-gold-hairline/40 font-label text-label-sm text-dark-primary">
+                Contributor
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">
+                GirlScript Summer of Code (GSSoC) 2026
+              </h3>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary tabular-nums">Rank #3,669 Globally</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Journey Section (Orbit Timeline) -->
+      <section id="journey" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">04 · Orbital Path</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Journey
+          </h2>
+        </div>
+
+        <div class="relative p-gutter-xl rounded-lg bg-dark-surface-container/55 backdrop-blur-md border border-gold-hairline/30 overflow-hidden">
+          <!-- Animated Celestial Orbit Timeline SVG -->
+          <svg viewBox="0 0 1000 135" class="w-full h-28 hidden md:block" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <defs>
+              <path id="journeyOrbitPath" d="M 40 96 Q 500 4 960 96"></path>
+              <radialGradient id="nodeGoldGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#F2CA50" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#F2CA50" stop-opacity="0"></stop>
+              </radialGradient>
+              <radialGradient id="nodeVioletGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#DAB9FF" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#DAB9FF" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+
+            <!-- Background outer orbit arc -->
+            <path d="M 20 112 Q 500 -10 980 112" fill="none" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.22" stroke-dasharray="2 6"></path>
+            <!-- Primary orbital trajectory -->
+            <use href="#journeyOrbitPath" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.55"></use>
+
+            <!-- Moving orbital satellite along the path -->
+            <circle r="3" fill="#FFE088">
+              <animateMotion dur="14s" repeatCount="indefinite">
+                <mpath href="#journeyOrbitPath"></mpath>
+              </animateMotion>
+            </circle>
+
+            <!-- Ambient twinkling stars -->
+            <circle cx="120" cy="36" r="1.3" fill="#DDE1FA" class="star-twinkle"></circle>
+            <circle cx="495" cy="22" r="1.5" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+            <circle cx="885" cy="34" r="1.3" fill="#FFBDCC" class="star-twinkle"></circle>
+
+            <!-- Milestone 1 Node: B.Tech AI (Ringed Gold Planet) -->
+            <line x1="250" y1="62" x2="250" y2="132" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+            <circle cx="250" cy="62" r="26" fill="url(#nodeGoldGlow)" class="nebula-drift"></circle>
+            <g class="planet-float">
+              <ellipse cx="250" cy="62" rx="19" ry="6" transform="rotate(-16 250 62)" fill="none" stroke="#F2CA50" stroke-width="1" stroke-opacity="0.75"></ellipse>
+              <circle cx="250" cy="62" r="9" fill="#21284A" stroke="#F2CA50" stroke-width="1.2"></circle>
+              <circle cx="250" cy="62" r="3" fill="#F2CA50"></circle>
+            </g>
+
+            <!-- Milestone 2 Node: Mirai School of Technology (Violet Moon) -->
+            <line x1="750" y1="62" x2="750" y2="132" stroke="#DAB9FF" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+            <circle cx="750" cy="62" r="26" fill="url(#nodeVioletGlow)" class="nebula-drift"></circle>
+            <g class="planet-float">
+              <circle cx="750" cy="62" r="16" fill="none" stroke="#DAB9FF" stroke-width="0.8" stroke-opacity="0.45" stroke-dasharray="2 3"></circle>
+              <circle cx="750" cy="62" r="8.5" fill="#2A1F47" stroke="#DAB9FF" stroke-width="1.2"></circle>
+              <circle cx="750" cy="62" r="3" fill="#DAB9FF"></circle>
+            </g>
+          </svg>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-dark-surface-container/80 border border-gold-hairline/35 hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-dark-primary ring-4 ring-gold-hairline/20 shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary tabular-nums">Aug 2024 – 2028</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Orbit 01</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">
+                B.Tech AI, Gandhinagar Institute of Technology
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                CGPA: 9.25 (3rd Year in progress). Machine learning foundations and Robotics Club member in 2nd year.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-dark-surface-container/80 border border-gold-hairline/35 hover:border-dark-secondary transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-dark-secondary ring-4 ring-dark-secondary/20 shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary tabular-nums">Jul – Aug 2026</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Orbit 02</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">
+                Summer AI Intern, Mirai School of Technology
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Worked across NLP and computer vision and built LeftoverLens.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Skills Section (Constellations — no percentage bars) -->
+      <section id="skills" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">05 · Star Charts</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Skills
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Data Constellation -->
+          <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 hover:border-gold-hairline/65 transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">Constellation I</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Data</h3>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">4 Stars</span>
+            </div>
+
+            <div class="rounded-md bg-dark-surface-container-lowest/75 border border-gold-hairline/20 p-gutter-md">
+              <svg viewBox="0 0 360 150" class="w-full h-36" role="img" aria-label="Data constellation: Python, NumPy, Pandas, Data Visualisation">
+                <!-- Constellation lines -->
+                <path d="M 48 104 L 138 42 L 236 92 L 310 38" fill="none" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.55"></path>
+                <path d="M 138 42 L 154 118" fill="none" stroke="#D4AF37" stroke-width="0.7" stroke-opacity="0.25" stroke-dasharray="3 3"></path>
+                <!-- Ambient dust stars -->
+                <circle cx="88" cy="30" r="1" fill="#DDE1FA" class="star-twinkle"></circle>
+                <circle cx="290" cy="118" r="1.2" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+                <!-- Star Nodes -->
+                <g>
+                  <circle cx="48" cy="104" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="48" cy="104" r="3.5" fill="#F2CA50" class="star-twinkle"></circle>
+                  <text x="48" y="128" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Python</text>
+                </g>
+                <g>
+                  <circle cx="138" cy="42" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="138" cy="42" r="3.5" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+                  <text x="138" y="24" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">NumPy</text>
+                </g>
+                <g>
+                  <circle cx="236" cy="92" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="236" cy="92" r="3.5" fill="#F2CA50" class="star-twinkle"></circle>
+                  <text x="236" y="116" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Pandas</text>
+                </g>
+                <g>
+                  <circle cx="310" cy="38" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="310" cy="38" r="3.5" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+                  <text x="292" y="22" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Data Visualisation</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- ML Constellation -->
+          <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 hover:border-dark-secondary/65 transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase tracking-widest">Constellation II</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">ML</h3>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">4 Stars</span>
+            </div>
+
+            <div class="rounded-md bg-dark-surface-container-lowest/75 border border-gold-hairline/20 p-gutter-md">
+              <svg viewBox="0 0 360 150" class="w-full h-36" role="img" aria-label="ML constellation: Scikit-learn, TensorFlow, Keras, Prompt Engineering">
+                <path d="M 62 52 L 166 36 L 266 76 L 154 114 Z" fill="none" stroke="#DAB9FF" stroke-width="1" stroke-opacity="0.5"></path>
+                <circle cx="308" cy="34" r="1.2" fill="#DAB9FF" class="star-twinkle"></circle>
+                <circle cx="46" cy="116" r="1" fill="#DDE1FA" class="star-twinkle-delayed"></circle>
+                <g>
+                  <circle cx="62" cy="52" r="9" fill="#DAB9FF" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="62" cy="52" r="3.5" fill="#DAB9FF" class="star-twinkle"></circle>
+                  <text x="62" y="34" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Scikit-learn</text>
+                </g>
+                <g>
+                  <circle cx="166" cy="36" r="9" fill="#DAB9FF" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="166" cy="36" r="3.5" fill="#DAB9FF" class="star-twinkle-delayed"></circle>
+                  <text x="166" y="20" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">TensorFlow</text>
+                </g>
+                <g>
+                  <circle cx="266" cy="76" r="9" fill="#DAB9FF" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="266" cy="76" r="3.5" fill="#DAB9FF" class="star-twinkle"></circle>
+                  <text x="304" y="80" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Keras</text>
+                </g>
+                <g>
+                  <circle cx="154" cy="114" r="9" fill="#DAB9FF" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="154" cy="114" r="3.5" fill="#DAB9FF" class="star-twinkle-delayed"></circle>
+                  <text x="154" y="136" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Prompt Engineering</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Web Constellation -->
+          <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 hover:border-dark-tertiary/65 transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-tertiary uppercase tracking-widest">Constellation III</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Web</h3>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">5 Stars</span>
+            </div>
+
+            <div class="rounded-md bg-dark-surface-container-lowest/75 border border-gold-hairline/20 p-gutter-md">
+              <svg viewBox="0 0 360 150" class="w-full h-36" role="img" aria-label="Web constellation: FastAPI, Streamlit, HTML, CSS, JavaScript">
+                <path d="M 48 86 L 122 38 L 196 86 L 292 42 M 122 38 L 164 118 M 196 86 L 288 112" fill="none" stroke="#FFBDCC" stroke-width="1" stroke-opacity="0.5"></path>
+                <circle cx="322" cy="82" r="1.1" fill="#FFBDCC" class="star-twinkle"></circle>
+                <g>
+                  <circle cx="48" cy="86" r="9" fill="#FFBDCC" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="48" cy="86" r="3.5" fill="#FFBDCC" class="star-twinkle"></circle>
+                  <text x="48" y="110" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">FastAPI</text>
+                </g>
+                <g>
+                  <circle cx="122" cy="38" r="9" fill="#FFBDCC" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="122" cy="38" r="3.5" fill="#FFBDCC" class="star-twinkle-delayed"></circle>
+                  <text x="122" y="22" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Streamlit</text>
+                </g>
+                <g>
+                  <circle cx="164" cy="118" r="9" fill="#FFBDCC" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="164" cy="118" r="3.5" fill="#FFBDCC" class="star-twinkle"></circle>
+                  <text x="164" y="138" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">HTML</text>
+                </g>
+                <g>
+                  <circle cx="292" cy="42" r="9" fill="#FFBDCC" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="292" cy="42" r="3.5" fill="#FFBDCC" class="star-twinkle-delayed"></circle>
+                  <text x="292" y="24" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">CSS</text>
+                </g>
+                <g>
+                  <circle cx="288" cy="112" r="9" fill="#FFBDCC" fill-opacity="0.16" class="nebula-drift"></circle>
+                  <circle cx="288" cy="112" r="3.5" fill="#FFBDCC" class="star-twinkle"></circle>
+                  <text x="288" y="134" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">JavaScript</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Tools Constellation -->
+          <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 hover:border-gold-hairline/65 transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">Constellation IV</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Tools</h3>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">3 Stars</span>
+            </div>
+
+            <div class="rounded-md bg-dark-surface-container-lowest/75 border border-gold-hairline/20 p-gutter-md">
+              <svg viewBox="0 0 360 150" class="w-full h-36" role="img" aria-label="Tools constellation: GitHub, Render, Claude Code">
+                <path d="M 74 98 L 180 44 L 286 94 Z" fill="none" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.5"></path>
+                <circle cx="110" cy="36" r="1" fill="#DDE1FA" class="star-twinkle"></circle>
+                <circle cx="262" cy="40" r="1.2" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+                <g>
+                  <circle cx="74" cy="98" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="74" cy="98" r="3.5" fill="#F2CA50" class="star-twinkle"></circle>
+                  <text x="74" y="122" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">GitHub</text>
+                </g>
+                <g>
+                  <circle cx="180" cy="44" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="180" cy="44" r="3.5" fill="#F2CA50" class="star-twinkle-delayed"></circle>
+                  <text x="180" y="26" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Render</text>
+                </g>
+                <g>
+                  <circle cx="286" cy="94" r="9" fill="#F2CA50" fill-opacity="0.14" class="nebula-drift"></circle>
+                  <circle cx="286" cy="94" r="3.5" fill="#F2CA50" class="star-twinkle"></circle>
+                  <text x="286" y="118" text-anchor="middle" fill="#DDE1FA" font-family="Poppins, sans-serif" font-size="12">Claude Code</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. Achievements Section -->
+      <section id="achievements" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">06 · Distinctions</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Achievements
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-lg">
+          <!-- Featured Achievement -->
+          <article class="p-gutter-xl rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-gold-hairline/50 flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-wider">Featured Distinction</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">
+                Certificate of Merit, All India Rank 38 · State Rank 2
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                National AI Olympiad · Accenture LearnVantage
+              </p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary tabular-nums shrink-0">Nov 2026</span>
+          </article>
+
+          <!-- Primary Credentials -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article class="p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">AI Skills Fest 2026</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Microsoft</p>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary tabular-nums shrink-0">Jun 2026</span>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Machine Learning</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">IEEE</p>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary tabular-nums shrink-0">Apr 2026</span>
+            </article>
+          </div>
+
+          <!-- Smaller Achievements -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="px-gutter-md py-2 rounded-full bg-dark-surface-container/60 border border-gold-hairline/25 font-body text-body-md text-dark-on-surface-variant">Elements of AI</span>
+            <span class="px-gutter-md py-2 rounded-full bg-dark-surface-container/60 border border-gold-hairline/25 font-body text-body-md text-dark-on-surface-variant">Programming Foundations with Python</span>
+            <span class="px-gutter-md py-2 rounded-full bg-dark-surface-container/60 border border-gold-hairline/25 font-body text-body-md text-dark-on-surface-variant">Prompt Engineering Bootcamp</span>
+            <span class="px-gutter-md py-2 rounded-full bg-dark-surface-container/60 border border-gold-hairline/25 font-body text-body-md text-dark-on-surface-variant">Robofest &#39;25</span>
+            <span class="px-gutter-md py-2 rounded-full bg-dark-surface-container/60 border border-gold-hairline/25 font-body text-body-md text-dark-on-surface-variant">SIH 2025</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact Section -->
+      <section id="contact" class="py-16 border-t border-gold-hairline/20">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase tracking-widest">07 · Signal</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+            Get in touch
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <a href="mailto:nupurjoshi1912@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 transition-colors duration-state-change hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Email</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface break-all">nupurjoshi1912@gmail.com</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0" aria-hidden="true">north_east</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nupur-joshi-574a44339/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 transition-colors duration-state-change hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">LinkedIn</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Nupur Joshi</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0" aria-hidden="true">north_east</span>
+          </a>
+
+          <a href="https://github.com/Nupurjoshi19" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container/70 backdrop-blur-md border border-gold-hairline/30 transition-colors duration-state-change hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">GitHub</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Nupurjoshi19</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0" aria-hidden="true">north_east</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-page-margin py-gutter-xl border-t border-gold-hairline/20 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">
+        Nupur Joshi · AI/ML Undergraduate · Ahmedabad
+      </p>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">
+        Night Observatory Portfolio
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+      const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileNavDrawer) {
+        const setMenuOpen = function (open) {
+          mobileNavDrawer.hidden = !open;
+          mobileMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (mobileMenuIcon) {
+            mobileMenuIcon.textContent = open ? 'close' : 'menu';
+          }
+        };
+
+        mobileMenuBtn.addEventListener('click', function () {
+          setMenuOpen(mobileNavDrawer.hidden);
+        });
+
+        mobileNavLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuOpen(false);
+          });
+        });
+      }
+
+      const starLayers = document.querySelectorAll('#parallax-starfield [data-parallax-speed]');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (starLayers.length && !prefersReducedMotion) {
+        let ticking = false;
+        const updateParallax = function () {
+          const scrollY = window.scrollY || window.pageYOffset || 0;
+          starLayers.forEach(function (layer) {
+            const speed = parseFloat(layer.getAttribute('data-parallax-speed')) || 0;
+            const offset = Math.min(scrollY * speed, 320);
+            layer.style.transform = 'translate3d(0, ' + (-offset).toFixed(2) + 'px, 0)';
+          });
+          ticking = false;
+        };
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            window.requestAnimationFrame(updateParallax);
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      const celestialViewport = document.getElementById('celestial-viewport');
+      const galaxyStage = document.getElementById('galaxy-3d-stage');
+      const galaxyCanvas = document.getElementById('galaxy-3d-canvas');
+      const parallaxGalaxy = document.getElementById('parallax-galaxy');
+      const parallaxPlanet = document.getElementById('parallax-planet');
+      const shootingStar = document.getElementById('hero-shooting-star');
+      const modeButtons = document.querySelectorAll('.celestial-mode-btn');
+      const navNodes = document.querySelectorAll('#galaxy-nav-nodes .galaxy-nav-node');
+
+      if (celestialViewport && modeButtons.length) {
+        modeButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const mode = btn.getAttribute('data-celestial-mode') || '3d-nav';
+            celestialViewport.setAttribute('data-view', mode);
+            modeButtons.forEach(function (other) {
+              const isActive = other === btn;
+              other.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+              other.classList.toggle('bg-dark-primary', isActive);
+              other.classList.toggle('text-dark-on-primary', isActive);
+              other.classList.toggle('text-dark-on-surface-variant', !isActive);
+              other.classList.toggle('hover:text-dark-primary', !isActive);
+            });
+          });
+        });
+      }
+
+      if (galaxyStage && galaxyCanvas) {
+        const ctx = galaxyCanvas.getContext('2d');
+        const W = galaxyCanvas.width;
+        const H = galaxyCanvas.height;
+        const cx = W / 2;
+        const cy = H / 2;
+        const fov = 520;
+
+        // Generate 3D spiral galaxy stars across two logarithmic arms
+        const stars = [];
+        const palette = ['#F2CA50', '#DAB9FF', '#FFBDCC', '#DDE1FA'];
+        for (let i = 0; i < 220; i++) {
+          const arm = i % 2;
+          const t = (i / 220) * 3.8 + 0.35;
+          const radius = 38 + t * 42 + ((i * 17) % 18 - 9);
+          const angle = t * 1.45 + arm * Math.PI + ((i * 13) % 10 - 5) * 0.05;
+          const spreadY = ((i * 29) % 24 - 12) * (1 - t * 0.12);
+          stars.push({
+            x: Math.cos(angle) * radius,
+            y: spreadY,
+            z: Math.sin(angle) * radius,
+            size: (i % 5 === 0) ? 1.8 : (i % 3 === 0 ? 1.3 : 0.9),
+            color: palette[i % palette.length],
+            alpha: 0.35 + ((i * 7) % 55) / 100
+          });
+        }
+
+        let rotX = 0.52;
+        let rotY = 0.18;
+        let spinAngle = 0;
+        let isDragging = false;
+        let dragMoved = false;
+        let lastX = 0;
+        let lastY = 0;
+
+        const project3D = function (x, y, z, angleOffset) {
+          const cosS = Math.cos(angleOffset);
+          const sinS = Math.sin(angleOffset);
+          const sx = x * cosS - z * sinS;
+          const sz = x * sinS + z * cosS;
+
+          const cosY = Math.cos(rotY);
+          const sinY = Math.sin(rotY);
+          const x1 = sx * cosY - sz * sinY;
+          const z1 = sx * sinY + sz * cosY;
+
+          const cosX = Math.cos(rotX);
+          const sinX = Math.sin(rotX);
+          const y2 = y * cosX - z1 * sinX;
+          const z2 = y * sinX + z1 * cosX;
+
+          const scale = fov / (fov + z2 + 120);
+          return {
+            px: cx + x1 * scale,
+            py: cy + y2 * scale,
+            scale: scale,
+            z: z2
+          };
+        };
+
+        const renderFrame = function () {
+          if (ctx) {
+            ctx.clearRect(0, 0, W, H);
+            for (let i = 0; i < stars.length; i++) {
+              const s = stars[i];
+              const p = project3D(s.x, s.y, s.z, spinAngle);
+              if (p.scale > 0.1) {
+                ctx.globalAlpha = Math.max(0.12, Math.min(0.92, s.alpha * p.scale));
+                ctx.fillStyle = s.color;
+                ctx.beginPath();
+                ctx.arc(p.px, p.py, s.size * p.scale, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            }
+            ctx.globalAlpha = 1;
+          }
+
+          if (navNodes.length) {
+            const stageW = galaxyStage.clientWidth || W;
+            const stageH = galaxyStage.clientHeight || H;
+            const scaleFactor = stageW / W;
+            navNodes.forEach(function (node) {
+              const baseAngle = parseFloat(node.getAttribute('data-orbit-angle')) || 0;
+              const radius = parseFloat(node.getAttribute('data-orbit-radius')) || 160;
+              const a = baseAngle + spinAngle * 0.45;
+              const nx = Math.cos(a) * radius;
+              const nz = Math.sin(a) * radius;
+              const ny = Math.sin(a * 2) * 14;
+              const p = project3D(nx, ny, nz, 0);
+              const screenX = p.px * scaleFactor;
+              const screenY = p.py * scaleFactor;
+              const nodeScale = Math.max(0.84, Math.min(1.08, p.scale * 1.16));
+              const depthOpacity = Math.max(0.55, Math.min(1, 0.45 + p.scale * 0.72));
+              node.style.transform = 'translate3d(' + screenX.toFixed(1) + 'px, ' + screenY.toFixed(1) + 'px, 0) translate(-50%, -50%) scale(' + nodeScale.toFixed(3) + ')';
+              node.style.opacity = depthOpacity.toFixed(2);
+              node.style.zIndex = String(Math.round(100 - p.z));
+            });
+          }
+        };
+
+        renderFrame();
+
+        if (!prefersReducedMotion) {
+          const animate3D = function () {
+            if (!isDragging) {
+              spinAngle += 0.0028;
+            }
+            renderFrame();
+            window.requestAnimationFrame(animate3D);
+          };
+          window.requestAnimationFrame(animate3D);
+        }
+
+        galaxyStage.addEventListener('pointerdown', function (e) {
+          if (e.target.closest('a')) return;
+          isDragging = true;
+          dragMoved = false;
+          lastX = e.clientX;
+          lastY = e.clientY;
+        });
+
+        window.addEventListener('pointermove', function (e) {
+          if (isDragging) {
+            const dx = e.clientX - lastX;
+            const dy = e.clientY - lastY;
+            if (Math.abs(dx) > 2 || Math.abs(dy) > 2) dragMoved = true;
+            rotY += dx * 0.008;
+            rotX = Math.max(-1.05, Math.min(1.05, rotX + dy * 0.008));
+            lastX = e.clientX;
+            lastY = e.clientY;
+            if (prefersReducedMotion) renderFrame();
+          }
+        });
+
+        window.addEventListener('pointerup', function () {
+          isDragging = false;
+        });
+
+        galaxyStage.addEventListener('mousemove', function (e) {
+          if (isDragging || prefersReducedMotion) return;
+          const rect = galaxyStage.getBoundingClientRect();
+          const nx = (e.clientX - rect.left) / rect.width - 0.5;
+          const ny = (e.clientY - rect.top) / rect.height - 0.5;
+          if (parallaxGalaxy) parallaxGalaxy.style.transform = 'translate(' + (nx * -12).toFixed(1) + 'px, ' + (ny * -12).toFixed(1) + 'px)';
+          if (parallaxPlanet) parallaxPlanet.style.transform = 'translate(' + (nx * 16).toFixed(1) + 'px, ' + (ny * 16).toFixed(1) + 'px)';
+        });
+
+        galaxyStage.addEventListener('mouseleave', function () {
+          if (parallaxGalaxy) parallaxGalaxy.style.transform = 'translate(0px, 0px)';
+          if (parallaxPlanet) parallaxPlanet.style.transform = 'translate(0px, 0px)';
+        });
+
+        galaxyStage.addEventListener('click', function (e) {
+          if (dragMoved || e.target.closest('a') || prefersReducedMotion || !shootingStar) return;
+          shootingStar.classList.remove('shooting-star');
+          void shootingStar.getBoundingClientRect();
+          shootingStar.classList.add('shooting-star');
+        });
+      }
+
+      const affectoInput = document.getElementById('affecto-input');
+      const affectoBtn = document.getElementById('affecto-analyze');
+      const resultsEl = document.getElementById('affecto-results');
+
+      if (affectoInput && affectoBtn && resultsEl) {
+        const keywords = {
+          joy: ['happy', 'joy', 'excited', 'great', 'wonderful', 'deploy', 'stars', 'align', 'win', 'smile', 'good', 'awesome'],
+          love: ['love', 'adore', 'cherish', 'grateful', 'heart', 'warm', 'kind', 'sweet', 'thankful'],
+          surprise: ['wow', 'surprise', 'unexpected', 'suddenly', 'amazing', 'shocked', 'whoa'],
+          sadness: ['sad', 'miss', 'lonely', 'cry', 'sorry', 'lost', 'tired', 'down', 'blue'],
+          fear: ['afraid', 'fear', 'scared', 'anxious', 'nervous', 'worry', 'worried', 'panic'],
+          anger: ['angry', 'mad', 'furious', 'hate', 'annoyed', 'frustrated', 'upset']
+        };
+
+        const runAffectoAnalysis = function () {
+          const text = (affectoInput.value || '').toLowerCase();
+          const scores = { joy: 10, love: 5, surprise: 5, sadness: 5, fear: 3, anger: 2 };
+          Object.keys(keywords).forEach(function (emotion) {
+            keywords[emotion].forEach(function (word) {
+              if (text.includes(word)) scores[emotion] += 35;
+            });
+          });
+          const total = Object.values(scores).reduce(function (a, b) { return a + b; }, 0);
+          Object.keys(scores).forEach(function (emotion) {
+            const pct = Math.round((scores[emotion] / total) * 100);
+            const target = resultsEl.querySelector('[data-emotion="' + emotion + '"]');
+            if (target) target.textContent = pct + '%';
+          });
+        };
+
+        affectoBtn.addEventListener('click', runAffectoAnalysis);
+        affectoInput.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            runAffectoAnalysis();
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
